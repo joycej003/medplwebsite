@@ -121,3 +121,44 @@ a:hover {
 }
 
 
+
+
+
+.site-footer {
+    max-width: 600px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid rgba(181, 138, 66, 0.45);
+    border-radius: 13px;
+    background: rgba(248, 235, 245, 0.78);
+    box-shadow: 0 10px 30px rgba(48, 37, 31, 0.12);
+    text-align: center;
+}
+
+
+.footer-name {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    letter-spacing: 0.03em;
+}
+
+.hw7-crop {
+    position: relative;
+    width: min(400px, 100%);
+    height: 430px;
+    margin: 10px auto;
+    padding: 0;
+    overflow: hidden;
+}
+
+.hw7-crop img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    transform: translateY(-33.333%);
+}
+
+
