@@ -1233,3 +1233,16 @@ html { min-height: 100%; }
         transform: none;
     }
 }
+
+.scene-ms-donna .scene-character--left {
+    width: min(56rem, 78vw) !important;
+    right: -3vw;
+    left: auto;
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .scene-character--left {
+        width: min(56rem, 98vw) !important;
+        right: -5vw;
+    }
+}

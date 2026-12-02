@@ -15,8 +15,9 @@ body::before {
     position: fixed;
     inset: 0;
     z-index: -1;
+    background-color: #f8f0f1;
     background-image: url("images/botanical-framed-card.webp");
-    background-size: cover;
+    background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: center;
     opacity: 0.85;
@@ -119,6 +120,8 @@ a:hover {
 
 .reading {
     display: block;
+    box-sizing: border-box;
+    width: min(100%, 50rem);
     padding: 20px 20px;
     margin: 24px auto;
     line-height: 1.4;
@@ -135,15 +138,19 @@ a:hover {
 
 .hw8 {
     display: block;
-    padding: 20px 20px;
+    box-sizing: border-box;
+    width: min(100% - 2rem, 38rem);
+    padding: 1.5rem 1.25rem;
     margin: 24px auto;
     line-height: 1.4;
     text-decoration: none;
-    color: rgb(196, 9, 96);
-    font-size: 30px;
-    border: 4px solid rgba(160, 228, 248, 0.845);
-    background-color: rgba(248, 235, 245, 0.45);
-    border-radius: 12px;
+    color: rgb(72, 48, 38);
+    font-family: Georgia, serif;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    border: 2px solid rgba(181, 138, 66, 0.6);
+    background-color: rgba(248, 235, 245, 0.72);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(72, 48, 38, 0.12);
 
 }
 
@@ -185,6 +192,62 @@ a:hover {
     height: auto;
     margin: 0;
     transform: translateY(-33.333%);
+}
+
+.home-page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    margin: 0;
+    padding: clamp(1.5rem, 5vh, 3.5rem) 1.25rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.home-page h1 {
+    margin: 0.35em 0 0.6em;
+    font-size: clamp(1.8rem, 4.3vw, 3rem);
+}
+
+.home-page .creative-statement {
+    box-sizing: border-box;
+    width: min(100%, 46rem);
+    margin: 0 auto clamp(1.25rem, 4vh, 2.5rem);
+}
+
+.home-page .home-links {
+    width: min(100%, 58rem);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.6rem, 2vw, 1.25rem);
+}
+
+.home-page .home-links .return {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 0.75rem 0.6rem;
+    text-align: center;
+}
+
+.home-page .site-footer {
+    box-sizing: border-box;
+    width: min(100%, 40rem);
+    margin: auto auto 0;
+}
+
+@media (max-width: 620px) {
+    .home-page { padding: 1.25rem 1rem; }
+
+    .home-page .creative-statement { padding: 1rem 1.1rem; }
+
+    .home-page .home-links {
+        width: min(100%, 24rem);
+        grid-template-columns: 1fr;
+        gap: 0.65rem;
+    }
+
+    .home-page .site-footer { margin-top: 2rem; }
 }
 
 
