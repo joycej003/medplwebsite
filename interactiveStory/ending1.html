@@ -10,13 +10,16 @@
         <img class="ending-character" src="images/characters/willow2.png" alt="" aria-hidden="true">
 
         <main class="story-content">
-        <h1>Ending 1: Willow at the Bakery</h1>
+        <h1>Willow at the Bakery</h1>
 
         <p> You find Willow at the bakery.</p>
+
+        <a class="restart-button" href="index.html">Restart Story</a>
 
             </main>
         <script>
             const cameFromShelter = new URLSearchParams(window.location.search).get("from") === "shelter";
+            if (cameFromShelter) document.body.classList.add("ending-one-shelter-route");
             document.querySelector(".ending-character:first-of-type").hidden = !cameFromShelter;
         </script>
     </body>

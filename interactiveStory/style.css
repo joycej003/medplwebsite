@@ -129,6 +129,21 @@
     outline-offset: 4px;
 }
 
+.story-content .restart-button {
+    display: inline-block;
+    margin-top: 0.8rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 999px;
+    background: #244a31;
+    color: #fffdf5;
+}
+
+.story-content .restart-button:hover,
+.story-content .restart-button:focus-visible {
+    background: #17653a;
+    color: #fffdf5;
+}
+
 .story-content { font-size: clamp(1.15rem, 2vw, 1.35rem); }
 .story-content h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
 .story-cover a { font-size: 1.15rem; }
@@ -400,7 +415,7 @@
 
 .scene-park .story-content {
     width: min(100%, 36rem);
-    transform: translateX(-7vw);
+    transform: translateX(-11vw);
     padding: clamp(1.25rem, 3vw, 2rem);
 }
 
@@ -920,6 +935,11 @@ html { min-height: 100%; }
     height: auto !important;
 }
 
+.scene-ending-one.ending-one-shelter-route .ending-character:first-of-type {
+    width: 56rem !important;
+    bottom: -5vh !important;
+}
+
 .scene-ending-one .ending-character:last-of-type {
     width: 38rem !important;
     height: auto !important;
@@ -1004,7 +1024,7 @@ html { min-height: 100%; }
     .scene-library.library-top-floor-open .story-content,
     .scene-bookstore .story-content,
     .scene-plaza .story-content {
-        left: 2vw;
+        left: 0;
         right: auto;
         transform: none;
     }
@@ -1188,4 +1208,13 @@ html { min-height: 100%; }
 
 @media (max-width: 700px) {
     .scene-grocery-store .story-content { width: min(calc(100vw - 2rem), 20rem) !important; }
+}
+
+.scene-park .scene-character[src*="belle.png"] {
+    right: 4vw;
+    left: auto;
+}
+
+@media (max-width: 700px) {
+    .scene-park .scene-character[src*="belle.png"] { right: 2vw; }
 }
