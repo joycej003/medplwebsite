@@ -16,7 +16,7 @@
 
 .scene-garden { background-image: url("images/background/s1garden.jpg"); }
 .scene-park { background-image: url("images/background/s2park.jpg"); }
-.scene-ms-donna { background-image: url("images/background/s3meetDonna.jpg"); }
+.scene-ms-donna { background-image: url("images/background/s3meetdonna.jpg"); }
 .scene-picnic { background-image: url("images/background/s4picnic.jpg"); }
 .scene-grocery-store { background-image: url("images/background/s5grocerystore.jpg"); }
 .scene-library { background-image: url("images/background/s6library.jpg"); }
@@ -886,7 +886,7 @@ html { min-height: 100%; }
     object-fit: contain !important;
 }
 
-.scene-character[src*="Belle.png"] {
+.scene-character[src*="belle.png"] {
     width: 30rem !important;
     height: 45rem !important;
 }
@@ -1013,7 +1013,7 @@ html { min-height: 100%; }
 
     .garden-maple-return .scene-character[src*="maple.png"] { right: -10vw; }
 
-    .scene-park .scene-character[src*="Belle.png"],
+    .scene-park .scene-character[src*="belle.png"],
     .scene-ms-donna .scene-character--left,
     .scene-library .scene-character,
     .scene-bookstore .scene-character--left,
