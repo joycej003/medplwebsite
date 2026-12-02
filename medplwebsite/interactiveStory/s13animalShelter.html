@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Animal Shelter</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="choices.js" defer></script>
+    </head>
+
+    <body class="story-scene scene-animal-shelter">
+        <img class="scene-character scene-character--left" src="images/characters/mrgrain.png" alt="" aria-hidden="true">
+        <img class="scene-character scene-character--right scene-character--small" src="images/characters/lostcat.png" alt="" aria-hidden="true" hidden>
+
+        <main class="story-content">
+        <h1>Scene 13: The Animal Shelter</h1>
+
+        <p id="library-info" hidden>You follow the bookmark from the library to the local animal shelter. You see that Mr. Grain is buying supplies.</p>
+        <details>
+            <summary>Talk to Mr. Grain</summary>
+            <p>He shows you a picture of the calico cat he is buying supplies for. It looks like Willow.</p>
+            <a href="/medplwebsite/interactiveStory/ending1.html?from=shelter">Follow Mr. Grain back to the bakery</a>
+        </details>
+
+        <br>
+
+
+        <details id="black-cat-story" hidden>
+            <summary>Wait for the black cat to be treated</summary>
+            <p>You notice that it matches a lost-cat poster.</p>
+            <a href="/medplwebsite/interactiveStory/ending3.html">Finish the search for the lost cat</a>
+        </details>
+
+        <script>
+            const cameFromBlackCat = new URLSearchParams(window.location.search).get("from") === "blackcat";
+            const cameFromLibrary = new URLSearchParams(window.location.search).get("from") === "library";
+            if (cameFromBlackCat) {
+                document.body.classList.add("animal-shelter-black-cat-route");
+                document.getElementById("black-cat-story").hidden = false;
+                document.querySelector(".scene-character--small").hidden = false;
+            }
+            if (cameFromLibrary) {
+                document.getElementById("library-info").hidden = false;
+            }
+        </script>
+
+            </main>
+    </body>
+
+</html>

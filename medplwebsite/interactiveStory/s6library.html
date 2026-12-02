@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>The Library</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="choices.js" defer></script>
+    </head>
+
+    <body class="story-scene scene-library">
+        <img class="scene-character scene-character--right" src="images/characters/book.png" alt="" aria-hidden="true" hidden>
+
+        <main class="story-content">
+        <h1>Scene 6: The Library</h1>
+
+        <details id="top-floor">
+            <summary>Check the top floor</summary>
+            <p>You find a book about caring for stray cats. A bookmark inside advertises the local animal shelter.</p>
+            <a href="/medplwebsite/interactiveStory/s13animalShelter.html?from=library">Follow the bookmark to the animal shelter</a>
+        </details>
+
+        <br>
+        <details>
+            <summary>Look out the window</summary>
+            <p>You see the park below and walk over to the picnic area.</p>
+            <a href="/medplwebsite/interactiveStory/s4picnic.html">Go to the picnic</a>
+        </details>
+
+        <script>
+            const topFloor = document.getElementById("top-floor");
+            const book = document.querySelector(".scene-character");
+            topFloor.addEventListener("toggle", () => {
+                book.hidden = !topFloor.open;
+                document.body.classList.toggle("library-top-floor-open", topFloor.open);
+            });
+        </script>
+
+            </main>
+    </body>
+
+</html>

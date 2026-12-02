@@ -3,14 +3,31 @@
     <head>
         <title>The Park</title>
         <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="choices.js" defer></script>
     </head>
 
-    <body>       
+    <body class="story-scene scene-park">
+        <img class="scene-character scene-character--right" src="images/characters/Belle.png" alt="" aria-hidden="true" hidden>
+
+        <main class="story-content">
         <h1>Scene 2: The Park</h1>
 
         <a href="/medplwebsite/interactiveStory/s4picnic.html">Look around the cherry blossom tree.</a>
-        <a href="/medplwebsite/interactiveStory/s10haveCat.html">Talk to the girl on the swing.</a>
 
+        <br> <br>
+        <details id="swing-girl">
+            <summary>Talk to the girl on the swing</summary>
+            <p>She is reading a book and holding a cat toy.</p>
+            <a href="/medplwebsite/interactiveStory/s10haveCat.html">Ask if she owns a cat</a>
+        </details>
+
+        <script>
+            const swingGirl = document.getElementById("swing-girl");
+            const belle = document.querySelector(".scene-character");
+            swingGirl.addEventListener("toggle", () => belle.hidden = !swingGirl.open);
+        </script>
+
+            </main>
     </body>
 
 </html>

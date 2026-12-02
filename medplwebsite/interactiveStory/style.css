@@ -1,0 +1,2918 @@
+.story-cover {
+    min-height: 100vh;
+    margin: 0;
+    background-image: url("images/background/cover.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.story-scene {
+    min-height: 100vh;
+    margin: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.scene-garden { background-image: url("images/background/s1garden.jpg"); }
+.scene-park { background-image: url("images/background/s2park.jpg"); }
+.scene-ms-donna { background-image: url("images/background/s3meetDonna.jpg"); }
+.scene-picnic { background-image: url("images/background/s4picnic.jpg"); }
+.scene-grocery-store { background-image: url("images/background/s5grocerystore.jpg"); }
+.scene-library { background-image: url("images/background/s6library.jpg"); }
+.scene-rain { background-image: url("images/background/s7rain.jpg"); }
+.scene-bakery { background-image: url("images/background/s8bakery.jpg"); }
+.scene-black-cat { background-image: url("images/background/s9blackcat.jpg"); }
+.scene-plaza { background-image: url("images/background/s11plaza.jpg"); }
+.scene-bookstore { background-image: url("images/background/s12bookstore.jpg"); }
+.scene-animal-shelter { background-image: url("images/background/s13animalshelter.jpg"); }
+
+.story-scene {
+    box-sizing: border-box;
+    padding: clamp(1.25rem, 5vw, 4rem);
+    display: grid;
+    place-items: center;
+    color: #02501d;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.story-content {
+    box-sizing: border-box;
+    width: min(100%, 42rem);
+    padding: clamp(1.5rem, 4vw, 2.75rem);
+    border: 3px solid rgba(121, 59, 23, 0.661);
+    border-radius: 1.25rem;
+    background: rgba(247, 226, 212, 0.919);
+    box-shadow: 0 1rem 3rem rgba(27, 38, 29, 0.24);
+    line-height: 1.65;
+}
+
+.story-content h1 {
+    margin-top: 0;
+    color: #007343;
+    line-height: 1.2;
+}
+
+.story-content p {
+    margin: 0.75rem 0 1rem;
+}
+
+.story-content a {
+    color: #000000;
+    font-weight: 600;
+    text-decoration : none;
+}
+
+.story-content a:hover,
+.story-content a:focus-visible {
+    color: #009749;
+}
+
+.story-content summary {
+    color: #000000;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.story-content a::before,
+.story-cover a::before {
+    content: "▶";
+    display: inline-block;
+    margin-right: 0.55em;
+    font-size: 0.72em;
+    vertical-align: 0.08em;
+}
+
+.scene-ending-one { background-image: url("images/background/ending1.jpg"); }
+.scene-ending-two { background-image: url("images/background/ending2.jpg"); }
+.scene-ending-three { background-image: url("images/background/s13animalshelter.jpg"); }
+
+
+
+.story-cover {
+    box-sizing: border-box;
+    padding: 2rem;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    color: #fffdf5;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+}
+
+.story-cover h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    line-height: 1.05;
+    text-shadow: 0 3px 16px rgba(22, 35, 25, 0.8);
+}
+
+.story-cover a {
+    display: inline-block;
+    padding: 0.8rem 1.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 999px;
+    background: rgba(36, 74, 49, 0.9);
+    box-shadow: 0 5px 18px rgba(22, 35, 25, 0.35);
+    color: #fffdf5;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.story-cover a:hover,
+.story-cover a:focus-visible {
+    background: #244a31;
+    color: #fffdf5;
+    transform: translateY(-2px);
+}
+
+.story-cover a:focus-visible {
+    outline: 3px solid #fffdf5;
+    outline-offset: 4px;
+}
+
+.story-content {
+    font-size: clamp(1.15rem, 2vw, 1.35rem);
+}
+
+.story-content h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.story-cover a {
+    font-size: 1.15rem;
+}
+
+.scene-ending-one .story-content {
+    border-top: 6px solid #c9823d;
+    background: rgba(255, 247, 232, 0.96);
+    box-shadow: 0 1rem 3rem rgba(77, 43, 20, 0.3);
+}
+
+.scene-ending-one .story-content h1 {
+    color: #844a24;
+}
+
+.scene-ending-two .story-content {
+    border-top: 6px solid #6f9b69;
+    background: rgba(243, 250, 236, 0.96);
+    box-shadow: 0 1rem 3rem rgba(31, 61, 38, 0.3);
+}
+
+
+
+.scene-ending-two .story-content h1 {
+    color: #3c693f;
+}
+
+.scene-ending-three .story-content {
+    border-top: 6px solid #66849b;
+    background: rgba(239, 246, 249, 0.96);
+    box-shadow: 0 1rem 3rem rgba(29, 48, 61, 0.3);
+}
+
+.scene-ending-three .story-content h1 {
+    color: #365c73;
+}
+
+.scene-ending-one,
+.scene-ending-two,
+.scene-ending-three {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 2rem clamp(1rem, 4vw, 3rem);
+}
+
+.scene-ending-one .story-content,
+.scene-ending-two .story-content,
+.scene-ending-three .story-content {
+    width: min(100%, 36rem);
+    margin-bottom: clamp(0rem, 3vh, 2rem);
+    padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.story-content summary {
+    padding: 0.25rem 0.4rem;
+    border-radius: 0.35rem;
+    transition: color 160ms ease;
+}
+
+.story-content summary:hover,
+.story-content summary:focus-visible {
+    color: #228a54;
+}
+
+.scene-ending-one,
+.scene-ending-two,
+.scene-ending-three {
+    position: relative;
+    overflow: hidden;
+}
+
+.scene-ending-one .story-content,
+.scene-ending-two .story-content,
+.scene-ending-three .story-content {
+    position: relative;
+    z-index: 2;
+}
+
+.ending-character {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 3%;
+    width: clamp(17rem, 40vw, 34rem);
+    max-height: 82vh;
+    object-fit: contain;
+    object-position: bottom;
+    pointer-events: none;
+}
+
+.scene-ending-one .ending-character:last-of-type,
+.scene-ending-two .ending-character:last-of-type {
+    right: 1%;
+    left: auto;
+    width: clamp(15rem, 36vw, 30rem);
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    left: 1%;
+}
+
+.scene-ending-three .ending-character {
+    left: 50%;
+    width: clamp(19rem, 46vw, 38rem);
+    transform: translateX(-50%);
+}
+
+@media (max-width: 700px) {
+    .ending-character {
+        left: -4rem;
+        width: 75vw;
+        max-height: 58vh;
+        opacity: 0.9;
+    }
+
+    .scene-ending-one .ending-character:last-of-type,
+    .scene-ending-two .ending-character:last-of-type {
+        right: -4rem;
+        width: 68vw;
+    }
+
+    .scene-ending-three .ending-character {
+        left: 50%;
+        width: 80vw;
+    }
+}
+
+.ending-character {
+    width: clamp(16rem, 32vw, 28rem);
+    height: min(76vh, 42rem);
+    max-height: none;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.scene-ending-one .ending-character:last-of-type,
+.scene-ending-two .ending-character:last-of-type {
+    width: clamp(15rem, 30vw, 26rem);
+    height: min(76vh, 42rem);
+}
+
+.scene-ending-three .ending-character {
+    width: clamp(18rem, 36vw, 31rem);
+    height: min(70vh, 38rem);
+}
+
+@media (max-width: 700px) {
+    .ending-character {
+        width: 55vw;
+        height: 55vh;
+    }
+
+    .scene-ending-one .ending-character:last-of-type,
+    .scene-ending-two .ending-character:last-of-type {
+        width: 52vw;
+        height: 55vh;
+    }
+
+    .scene-ending-three .ending-character {
+        width: 66vw;
+        height: 54vh;
+    }
+}
+
+.scene-ending-one .story-content,
+.scene-ending-two .story-content,
+.scene-ending-three .story-content {
+    width: min(100%, 29rem);
+    padding: 1.15rem 1.5rem;
+    font-size: 1.08rem;
+}
+
+.scene-ending-one .story-content h1,
+.scene-ending-two .story-content h1,
+.scene-ending-three .story-content h1 {
+    margin-bottom: 0.45rem;
+    font-size: clamp(1.45rem, 3vw, 1.9rem);
+}
+
+.scene-ending-one .story-content p,
+.scene-ending-two .story-content p,
+.scene-ending-three .story-content p {
+    margin: 0.4rem 0 0;
+}
+
+.scene-ending-three {
+    justify-content: flex-end;
+}
+
+.scene-ending-three .ending-character {
+    left: 0;
+    transform: none;
+}
+
+.scene-ending-three .story-content {
+    margin-right: clamp(1rem, 5vw, 5rem);
+    margin-left: auto;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-three .ending-character {
+        left: -8vw;
+        width: 58vw;
+        height: 54vh;
+    }
+
+    .scene-ending-three .story-content {
+        width: min(72vw, 29rem);
+        margin-right: 0;
+    }
+}
+
+.scene-ending-three .ending-character {
+    left: 5vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-three .ending-character {
+        left: 2vw;
+    }
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    right: 1%;
+    left: auto;
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    right: auto;
+    left: 1%;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:first-of-type {
+        right: -4rem;
+        left: auto;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        right: auto;
+        left: -4rem;
+    }
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: clamp(13rem, 26vw, 22rem);
+    height: min(68vh, 36rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:last-of-type {
+        width: 45vw;
+        height: 48vh;
+    }
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: clamp(11rem, 21vw, 18rem);
+    height: min(58vh, 31rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:last-of-type {
+        width: 37vw;
+        height: 40vh;
+    }
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: clamp(17rem, 30vw, 25rem);
+    height: auto;
+    max-height: 58vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:last-of-type {
+        width: min(62vw, 18rem);
+        height: auto;
+        max-height: 48vh;
+    }
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: clamp(19rem, 34vw, 29rem);
+    max-height: 66vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:last-of-type {
+        width: min(72vw, 22rem);
+        max-height: 56vh;
+    }
+}
+
+.scene-ending-two {
+    display: block;
+}
+
+.scene-ending-two .story-content {
+    position: absolute;
+    top: clamp(1.5rem, 8vh, 5rem);
+    right: clamp(1rem, 5vw, 5rem);
+    width: min(29rem, 38vw);
+    margin: 0;
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    right: auto;
+    bottom: 0;
+    left: 0;
+    width: clamp(18rem, 34vw, 29rem);
+    height: auto;
+    max-height: 78vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    right: auto;
+    bottom: 0;
+    left: 24vw;
+    width: clamp(25rem, 48vw, 40rem);
+    height: auto;
+    max-height: 92vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .story-content {
+        top: 1rem;
+        right: 1rem;
+        width: min(82vw, 29rem);
+    }
+
+    .scene-ending-two .ending-character:first-of-type {
+        left: -7vw;
+        width: 58vw;
+        max-height: 48vh;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        left: 15vw;
+        width: 88vw;
+        max-height: 60vh;
+    }
+}
+
+.scene-ending-two .story-content {
+    top: clamp(1.5rem, 7vh, 5rem);
+    right: auto;
+    left: clamp(1rem, 5vw, 5rem);
+    width: min(29rem, 40vw);
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    right: -8vw;
+    bottom: 0;
+    left: auto;
+    width: 72vw;
+    height: 100vh;
+    max-height: none;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    right: auto;
+    bottom: 0;
+    left: -4vw;
+    width: 65vw;
+    height: 62vh;
+    max-height: none;
+    object-fit: cover;
+    object-position: center top;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .story-content {
+        top: 1rem;
+        left: 1rem;
+        right: auto;
+        width: min(78vw, 29rem);
+    }
+
+    .scene-ending-two .ending-character:first-of-type {
+        right: -8vw;
+        width: 100vw;
+        height: 96vh;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        left: -6vw;
+        width: 78vw;
+        height: 58vh;
+    }
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    right: -13vw;
+    bottom: -11vh;
+    width: 82vw;
+    height: 111vh;
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: 56vw;
+    height: 54vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:first-of-type {
+        right: -20vw;
+        bottom: -9vh;
+        width: 110vw;
+        height: 108vh;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        width: 68vw;
+        height: 50vh;
+    }
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    bottom: -16vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:first-of-type {
+        bottom: -13vh;
+    }
+}
+
+.scene-ending-two .story-content {
+    left: clamp(2rem, 8vw, 7rem);
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    left: 0;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .story-content {
+        left: 1.5rem;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        left: -2vw;
+    }
+}
+
+.scene-ending-two .story-content {
+    top: clamp(2rem, 11vh, 6rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .story-content {
+        top: 1.75rem;
+    }
+}
+
+.scene-ending-two .story-content {
+    top: clamp(3rem, 17vh, 9rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .story-content {
+        top: 3rem;
+    }
+}
+
+.scene-ending-one .ending-character:first-of-type {
+    right: -8vw;
+    bottom: -12vh;
+    left: auto;
+    width: 78vw;
+    height: 112vh;
+    max-height: none;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.scene-ending-one .ending-character:last-of-type {
+    right: 3%;
+    bottom: 0;
+    left: auto;
+    width: clamp(15rem, 30vw, 25rem);
+    height: auto;
+    max-height: 62vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .ending-character:first-of-type {
+        right: -10vw;
+        bottom: -10vh;
+        width: 100vw;
+        height: 110vh;
+    }
+
+    .scene-ending-one .ending-character:last-of-type {
+        right: -2vw;
+        width: 52vw;
+        max-height: 48vh;
+    }
+}
+
+.scene-ending-one .ending-character:first-of-type {
+    right: auto;
+    left: -8vw;
+}
+
+.scene-ending-one .ending-character:last-of-type {
+    width: clamp(18rem, 38vw, 32rem);
+    max-height: 72vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .ending-character:first-of-type {
+        right: auto;
+        left: -8vw;
+    }
+
+    .scene-ending-one .ending-character:last-of-type {
+        width: 62vw;
+        max-height: 56vh;
+    }
+}
+
+.scene-ending-one .ending-character:first-of-type {
+    width: 68vw;
+    height: 100vh;
+    bottom: -10vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .ending-character:first-of-type {
+        width: 90vw;
+        height: 100vh;
+        bottom: -8vh;
+    }
+}
+
+.scene-ending-one {
+    display: block;
+}
+
+.scene-ending-one .story-content {
+    position: absolute;
+    top: clamp(1.5rem, 7vh, 5rem);
+    right: clamp(1rem, 5vw, 5rem);
+    bottom: auto;
+    left: auto;
+    width: min(29rem, 40vw);
+    margin: 0;
+}
+
+.scene-ending-one .ending-character:last-of-type {
+    right: 0;
+    bottom: 0;
+    left: auto;
+    width: clamp(22rem, 44vw, 37rem);
+    max-height: 70vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        top: 1rem;
+        right: 1rem;
+        width: min(78vw, 29rem);
+    }
+
+    .scene-ending-one .ending-character:last-of-type {
+        right: -8vw;
+        width: 78vw;
+        max-height: 56vh;
+    }
+}
+
+.scene-ending-one .story-content {
+    top: clamp(3rem, 12vh, 7rem);
+    right: clamp(2rem, 8vw, 7rem);
+}
+
+.scene-ending-one .ending-character:last-of-type {
+    right: 5vw;
+    bottom: 3vh;
+    width: clamp(23rem, 47vw, 39rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        top: 1.75rem;
+        right: 1.5rem;
+    }
+
+    .scene-ending-one .ending-character:last-of-type {
+        right: -2vw;
+        bottom: 2vh;
+        width: 82vw;
+    }
+}
+
+.scene-ending-one .story-content {
+    right: clamp(3rem, 12vw, 9rem);
+}
+
+.scene-ending-one .ending-character:last-of-type {
+    right: 9vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        right: 2.5rem;
+    }
+
+    .scene-ending-one .ending-character:last-of-type {
+        right: 3vw;
+    }
+}
+
+.scene-ending-one .story-content {
+    top: clamp(3.5rem, 15vh, 8rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        top: 2.25rem;
+    }
+}
+
+.scene-ending-three .ending-character {
+    left: 9vw;
+    width: clamp(16rem, 31vw, 27rem);
+    height: min(62vh, 34rem);
+}
+
+.scene-ending-three .story-content {
+    margin-bottom: clamp(2rem, 8vh, 5rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-three .ending-character {
+        left: 6vw;
+        width: 55vw;
+        height: 50vh;
+    }
+
+    .scene-ending-three .story-content {
+        margin-bottom: 4vh;
+    }
+}
+
+.scene-ending-three .ending-character {
+    bottom: 6vh;
+}
+
+.scene-ending-three .story-content {
+    margin-bottom: clamp(3rem, 13vh, 8rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-three .ending-character {
+        bottom: 5vh;
+    }
+
+    .scene-ending-three .story-content {
+        margin-bottom: 8vh;
+    }
+}
+
+.scene-ending-three .ending-character {
+    left: 12vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-three .ending-character {
+        left: 9vw;
+    }
+}
+
+.story-scene {
+    position: relative;
+    overflow: hidden;
+}
+
+.story-content {
+    position: relative;
+    z-index: 2;
+}
+
+.scene-character {
+    position: absolute;
+    z-index: 1;
+    bottom: -2vh;
+    width: min(44vw, 38rem);
+    max-height: 78vh;
+    object-fit: contain;
+    object-position: center bottom;
+    pointer-events: none;
+}
+
+.scene-character[hidden] {
+    display: none;
+}
+
+.scene-character--left {
+    left: -7vw;
+}
+
+.scene-character--right {
+    right: -7vw;
+}
+
+.scene-character--small {
+    width: min(34vw, 29rem);
+}
+
+@media (max-width: 700px) {
+    .scene-character {
+        top: 0;
+        bottom: auto;
+        width: 65vw;
+        max-height: 42vh;
+    }
+
+    .scene-character--left {
+        left: -15vw;
+    }
+
+    .scene-character--right {
+        right: -15vw;
+    }
+
+    .scene-character--small {
+        width: 52vw;
+    }
+}
+
+.scene-park .scene-character {
+    width: min(62vw, 52rem);
+    max-height: 88vh;
+}
+
+.scene-park .story-content {
+    transform: translateX(-4vw);
+}
+
+@media (max-width: 700px) {
+    .scene-park .scene-character {
+        width: 76vw;
+        max-height: 52vh;
+    }
+
+    .scene-park .story-content {
+        transform: translateX(-2vw);
+    }
+}
+
+.scene-park .scene-character {
+    z-index: 3;
+    width: min(72vw, 60rem);
+    max-height: 96vh;
+    bottom: 4vh;
+}
+
+@media (max-width: 700px) {
+    .scene-park .scene-character {
+        top: -3vh;
+        bottom: auto;
+        width: 84vw;
+        max-height: 58vh;
+    }
+}
+
+.scene-park .scene-character--right {
+    right: -12vw;
+}
+
+.scene-park .story-content {
+    width: min(100%, 36rem);
+    transform: translateX(-7vw);
+    padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+@media (max-width: 700px) {
+    .scene-park .scene-character--right {
+        right: -20vw;
+    }
+
+    .scene-park .story-content {
+        width: 90%;
+        transform: translateX(-5vw);
+    }
+}
+
+.scene-grocery-store .scene-character--left {
+    width: min(62vw, 54rem);
+    max-height: 90vh;
+}
+
+.scene-grocery-store .story-content {
+    width: min(100%, 34rem);
+    padding: clamp(1.15rem, 3vw, 1.8rem);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .scene-character--left {
+        width: 76vw;
+        max-height: 48vh;
+    }
+
+    .scene-grocery-store .story-content {
+        width: 90%;
+        padding: 1.1rem;
+    }
+}
+
+.scene-grocery-store .scene-character--left {
+    left: -6vw;
+    width: 66vw;
+    height: 96vh;
+    max-height: none;
+    object-fit: cover;
+    object-position: center top;
+    transform: scaleX(-1);
+}
+
+.scene-grocery-store .story-content {
+    width: min(100%, 30rem);
+    padding: 1rem 1.25rem;
+    font-size: 1.05rem;
+}
+
+.scene-grocery-store .story-content h1 {
+    font-size: clamp(1.55rem, 3vw, 2rem);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .scene-character--left {
+        left: -10vw;
+        width: 84vw;
+        height: 88vh;
+    }
+
+    .scene-grocery-store .story-content {
+        width: 82%;
+        padding: 0.9rem;
+    }
+}
+
+.scene-grocery-store .scene-character--left {
+    width: 60vw;
+    height: 88vh;
+}
+
+.scene-grocery-store .story-content {
+    width: min(100%, 34rem);
+    transform: translateX(3vw);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .scene-character--left {
+        width: 76vw;
+        height: 80vh;
+    }
+
+    .scene-grocery-store .story-content {
+        width: 90%;
+        transform: translateX(2vw);
+    }
+}
+
+html {
+    min-height: 100%;
+}
+
+.scene-grocery-store {
+    min-height: 100vh;
+    min-height: 100svh;
+    background-color: #667252;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.scene-grocery-store .scene-character--left {
+    bottom: 4vh;
+}
+
+.scene-grocery-store .story-content {
+    transform: translateX(5vw);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .scene-character--left {
+        top: -2vh;
+        bottom: auto;
+    }
+
+    .scene-grocery-store .story-content {
+        transform: translateX(3vw);
+    }
+}
+
+.scene-grocery-store .story-content {
+    width: min(100%, 37rem);
+    padding: 1.1rem 1.4rem;
+    transform: translateX(7vw);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .story-content {
+        width: 93%;
+        padding: 1rem 1.1rem;
+        transform: translateX(4vw);
+    }
+}
+
+.scene-grocery-store .scene-character--left {
+    left: -10vw;
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .scene-character--left {
+        left: -14vw;
+    }
+}
+
+.scene-grocery-store .story-content {
+    width: min(100%, 34rem);
+    transform: translateX(9vw);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .story-content {
+        width: 88%;
+        transform: translateX(5vw);
+    }
+}
+
+.scene-character[src*="lostcat.png"] {
+    width: min(43vw, 36rem);
+    max-height: 88vh;
+    bottom: 5vh;
+    transform: scaleX(-1);
+}
+
+@media (max-width: 700px) {
+    .scene-character[src*="lostcat.png"] {
+        top: -2vh;
+        bottom: auto;
+        width: 70vw;
+        max-height: 52vh;
+    }
+}
+
+.scene-grocery-store .story-content {
+    transform: translate(9vw, -10vh);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .story-content {
+        transform: translate(5vw, -8vh);
+    }
+}
+
+.scene-grocery-store .story-content {
+    transform: translate(9vw, -14vh);
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .story-content {
+        transform: translate(5vw, -11vh);
+    }
+}
+
+.scene-grocery-store .scene-character[src*="lostcat.png"] {
+    right: -3vw;
+    bottom: 2vh;
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .scene-character[src*="lostcat.png"] {
+        right: -10vw;
+        top: 1vh;
+        bottom: auto;
+    }
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    width: 76vw;
+    height: 103vh;
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: 52vw;
+    height: 50vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:first-of-type {
+        width: 100vw;
+        height: 101vh;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        width: 64vw;
+        height: 47vh;
+    }
+}
+
+.scene-ending-two {
+    isolation: isolate;
+    min-height: 100vh;
+    min-height: 100svh;
+    background-image: none;
+}
+
+.scene-ending-two::before {
+    content: "";
+    position: fixed;
+    z-index: 0;
+    inset: 0;
+    background-image: url("images/background/ending2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    bottom: -19vh;
+}
+
+.scene-ending-two .story-content {
+    left: clamp(2.5rem, 10vw, 8rem);
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    left: 4vw;
+    width: 48vw;
+    height: 46vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:first-of-type {
+        bottom: -15vh;
+    }
+
+    .scene-ending-two .story-content {
+        left: 2rem;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        left: 1vw;
+        width: 58vw;
+        height: 44vh;
+    }
+}
+
+.scene-ending-two .story-content {
+    left: clamp(3.5rem, 14vw, 10rem);
+    top: clamp(4rem, 20vh, 11rem);
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    right: auto;
+    left: 7vw;
+    width: 56vw;
+    height: 58vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .story-content {
+        left: 2.5rem;
+        top: 4rem;
+    }
+
+    .scene-ending-two .ending-character:last-of-type {
+        left: 4vw;
+        width: 78vw;
+        height: 54vh;
+    }
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: 51vw;
+    height: 53vh;
+    object-fit: contain;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:last-of-type {
+        width: 70vw;
+        height: 49vh;
+    }
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    left: 11vw;
+    width: 47vw;
+    height: 49vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:last-of-type {
+        left: 7vw;
+        width: 64vw;
+        height: 44vh;
+    }
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    left: 15vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .ending-character:last-of-type {
+        left: 10vw;
+    }
+}
+
+.scene-bookstore .scene-character--left {
+    right: -7vw;
+    left: auto;
+    width: min(62vw, 54rem);
+    max-height: 90vh;
+}
+
+.scene-bookstore .story-content {
+    width: min(100%, 34rem);
+    padding: 1.2rem;
+    transform: translateX(-4vw);
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .scene-character--left {
+        right: -15vw;
+        left: auto;
+        width: 88vw;
+        max-height: 58vh;
+    }
+
+    .scene-bookstore .story-content {
+        width: 86%;
+        padding: 1rem;
+        transform: translateX(-4vw);
+    }
+}
+
+.scene-bookstore .scene-character--left {
+    width: min(68vw, 58rem);
+    max-height: 94vh;
+    bottom: 3vh;
+}
+
+.scene-bookstore .story-content {
+    width: min(100%, 30rem);
+    padding: 1rem;
+    transform: translateX(-6vw);
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .scene-character--left {
+        width: 92vw;
+        max-height: 62vh;
+        top: -2vh;
+        bottom: auto;
+    }
+
+    .scene-bookstore .story-content {
+        width: 82%;
+        transform: translateX(-6vw);
+    }
+}
+
+.scene-bookstore .scene-character--left {
+    width: min(74vw, 64rem);
+    max-height: 98vh;
+    bottom: 6vh;
+}
+
+.scene-bookstore .story-content {
+    width: min(100%, 27rem);
+    padding: 0.85rem 1rem;
+    transform: translateX(-9vw);
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .scene-character--left {
+        width: 96vw;
+        max-height: 68vh;
+        top: -4vh;
+        bottom: auto;
+    }
+
+    .scene-bookstore .story-content {
+        width: 76%;
+        padding: 0.85rem;
+        transform: translateX(-7vw);
+    }
+}
+
+.scene-bookstore {
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.story-scene {
+    background-attachment: fixed;
+}
+
+.scene-bookstore .scene-character--left {
+    right: -12vw;
+    width: min(82vw, 70rem);
+    max-height: 98vh;
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .scene-character--left {
+        right: -20vw;
+        width: 100vw;
+        max-height: 70vh;
+    }
+}
+
+.scene-bookstore .story-content {
+    width: min(100%, 32rem);
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+}
+
+.scene-bookstore .story-content h1 {
+    margin-bottom: 0.35rem;
+    font-size: clamp(1.4rem, 2.8vw, 1.8rem);
+}
+
+.scene-bookstore .story-content p {
+    margin: 0.35rem 0 0.6rem;
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .story-content {
+        width: 82%;
+        padding: 0.65rem 0.9rem;
+    }
+}
+
+.story-scene .story-content {
+    width: min(100%, 34rem);
+    padding: 1.1rem 1.4rem;
+    font-size: 1.05rem;
+}
+
+.story-scene .story-content h1 {
+    font-size: clamp(1.55rem, 3vw, 2rem);
+}
+
+@media (max-width: 700px) {
+    .story-scene .story-content {
+        width: 88%;
+        padding: 1rem 1.1rem;
+    }
+}
+
+.scene-picnic .story-content {
+    transform: translateY(-4vh);
+}
+
+@media (max-width: 700px) {
+    .scene-picnic .story-content {
+        transform: translateY(-3vh);
+    }
+}
+
+.scene-picnic .story-content {
+    transform: translateY(-7vh);
+}
+
+@media (max-width: 700px) {
+    .scene-picnic .story-content {
+        transform: translateY(-5vh);
+    }
+}
+
+.scene-ending-two .story-content {
+    width: min(100%, 31rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two .story-content {
+        width: 84%;
+    }
+}
+
+.scene-bookstore .story-content {
+    width: min(100%, 29rem);
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+}
+
+.scene-bookstore .story-content h1 {
+    margin-bottom: 0.3rem;
+    font-size: clamp(1.4rem, 2.8vw, 1.8rem);
+}
+
+.scene-bookstore .story-content p {
+    margin: 0.3rem 0 0.5rem;
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .story-content {
+        width: 78%;
+        padding: 0.7rem 0.85rem;
+    }
+}
+
+.scene-bookstore .story-content {
+    transform: translate(-12vw, -3vh);
+}
+
+.scene-bookstore .scene-character--left {
+    right: -16vw;
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .story-content {
+        transform: translate(-9vw, -2vh);
+    }
+
+    .scene-bookstore .scene-character--left {
+        right: -24vw;
+    }
+}
+
+.scene-bookstore .scene-character--left {
+    width: min(76vw, 66rem);
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .scene-character--left {
+        width: 90vw;
+    }
+}
+
+.scene-bookstore .story-content {
+    transform: translate(-9vw, -3vh);
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .story-content {
+        transform: translate(-6vw, -2vh);
+    }
+}
+
+.scene-bookstore .story-content {
+    transform: translate(-12vw, -3vh);
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .story-content {
+        transform: translate(-9vw, -2vh);
+    }
+}
+
+.scene-library .scene-character {
+    width: min(46vw, 40rem);
+    max-height: 82vh;
+}
+
+.scene-library.library-top-floor-open .story-content {
+    transform: translateX(-7vw);
+}
+
+@media (max-width: 700px) {
+    .scene-library .scene-character {
+        width: 60vw;
+        max-height: 50vh;
+    }
+
+    .scene-library.library-top-floor-open .story-content {
+        transform: translateX(-3vw);
+    }
+}
+
+.scene-library .scene-character {
+    right: -3vw;
+    width: min(40vw, 34rem);
+    max-height: 72vh;
+}
+
+.scene-library.library-top-floor-open .story-content {
+    width: min(100%, 31rem);
+    transform: translateX(-11vw);
+}
+
+@media (max-width: 700px) {
+    .scene-library .scene-character {
+        right: -7vw;
+        width: 45vw;
+        max-height: 42vh;
+    }
+
+    .scene-library.library-top-floor-open .story-content {
+        width: 82%;
+        transform: translateX(-5vw);
+    }
+}
+
+.scene-library .scene-character {
+    right: 2vw;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+}
+
+.scene-library.library-top-floor-open .story-content {
+    transform: translateX(-15vw);
+}
+
+@media (max-width: 700px) {
+    .scene-library .scene-character {
+        right: 0;
+        top: 50%;
+        bottom: auto;
+        transform: translateY(-50%);
+    }
+
+    .scene-library.library-top-floor-open .story-content {
+        transform: translateX(-8vw);
+    }
+}
+
+.scene-library .scene-character {
+    right: 7vw;
+}
+
+.scene-library.library-top-floor-open .story-content {
+    transform: translateX(-19vw);
+}
+
+@media (max-width: 700px) {
+    .scene-library .scene-character {
+        right: 5vw;
+    }
+
+    .scene-library.library-top-floor-open .story-content {
+        transform: translateX(-12vw);
+    }
+}
+
+.scene-library .scene-character {
+    right: 2vw;
+}
+
+.scene-library.library-top-floor-open .story-content {
+    transform: translateX(-14vw);
+}
+
+@media (max-width: 700px) {
+    .scene-library .scene-character {
+        right: 0;
+    }
+
+    .scene-library.library-top-floor-open .story-content {
+        transform: translateX(-7vw);
+    }
+}
+
+.scene-animal-shelter .scene-character--left {
+    left: -7vw;
+    width: min(68vw, 58rem);
+    max-height: 90vh;
+}
+
+.scene-animal-shelter .story-content {
+    width: min(100%, 31rem);
+    padding: 1rem 1.2rem;
+    transform: translateX(5vw);
+}
+
+@media (max-width: 700px) {
+    .scene-animal-shelter .scene-character--left {
+        width: 82vw;
+        max-height: 54vh;
+    }
+
+    .scene-animal-shelter .story-content {
+        width: 84%;
+        transform: translateX(3vw);
+    }
+}
+
+.scene-animal-shelter .scene-character--left {
+    left: -8vw;
+    bottom: -10vh;
+    width: 68vw;
+    height: 100vh;
+    max-height: none;
+    object-fit: cover;
+    object-position: center top;
+}
+
+@media (max-width: 700px) {
+    .scene-animal-shelter .scene-character--left {
+        left: -8vw;
+        bottom: -8vh;
+        width: 90vw;
+        height: 100vh;
+    }
+}
+
+.scene-animal-shelter .scene-character--left {
+    width: 64vw;
+    height: 94vh;
+    bottom: -8vh;
+}
+
+.scene-animal-shelter .story-content {
+    transform: translateX(8vw);
+}
+
+@media (max-width: 700px) {
+    .scene-animal-shelter .scene-character--left {
+        width: 84vw;
+        height: 94vh;
+        bottom: -6vh;
+    }
+
+    .scene-animal-shelter .story-content {
+        transform: translateX(5vw);
+    }
+}
+
+.scene-bookstore .story-content {
+    width: min(100%, 33rem);
+    padding: 1.1rem 1.3rem;
+    font-size: 1.05rem;
+}
+
+.scene-bookstore .story-content h1 {
+    font-size: clamp(1.55rem, 3vw, 2rem);
+}
+
+@media (max-width: 700px) {
+    .scene-bookstore .story-content {
+        width: 84%;
+        padding: 1rem 1.1rem;
+    }
+}
+
+.scene-garden .scene-character--left {
+    width: min(62vw, 54rem);
+    max-height: 88vh;
+    transform: scaleX(-1);
+}
+
+.scene-garden .story-content {
+    width: min(100%, 31rem);
+    padding: 1rem 1.2rem;
+}
+
+@media (max-width: 700px) {
+    .scene-garden .scene-character--left {
+        width: 80vw;
+        max-height: 52vh;
+    }
+
+    .scene-garden .story-content {
+        width: 84%;
+    }
+}
+
+.scene-garden .scene-character--left {
+    width: min(70vw, 60rem);
+    max-height: 94vh;
+    bottom: 5vh;
+}
+
+.scene-garden .story-content {
+    transform: translateX(5vw);
+}
+
+@media (max-width: 700px) {
+    .scene-garden .scene-character--left {
+        width: 90vw;
+        max-height: 60vh;
+        top: -5vh;
+        bottom: auto;
+    }
+
+    .scene-garden .story-content {
+        transform: translateX(3vw);
+    }
+}
+
+.scene-garden .scene-character--left {
+    left: -11vw;
+    width: min(76vw, 65rem);
+    max-height: 96vh;
+}
+
+.scene-garden .story-content {
+    transform: translateX(8vw);
+}
+
+@media (max-width: 700px) {
+    .scene-garden .scene-character--left {
+        left: -18vw;
+        width: 98vw;
+        max-height: 64vh;
+    }
+
+    .scene-garden .story-content {
+        transform: translateX(6vw);
+    }
+}
+
+.scene-garden .scene-character--left {
+    left: -15vw;
+}
+
+.scene-garden .story-content {
+    width: min(100%, 29rem);
+    transform: translateX(12vw);
+}
+
+@media (max-width: 700px) {
+    .scene-garden .scene-character--left {
+        left: -23vw;
+    }
+
+    .scene-garden .story-content {
+        width: 80%;
+        transform: translateX(9vw);
+    }
+}
+
+.scene-ms-donna .scene-character--left {
+    right: -7vw;
+    left: auto;
+    width: min(64vw, 55rem);
+    max-height: 90vh;
+}
+
+.scene-ms-donna .story-content {
+    width: min(100%, 29rem);
+    padding: 1rem 1.2rem;
+    transform: translateX(-5vw);
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .scene-character--left {
+        right: -13vw;
+        left: auto;
+        width: 82vw;
+        max-height: 55vh;
+    }
+
+    .scene-ms-donna .story-content {
+        width: 80%;
+        transform: translateX(-6vw);
+    }
+}
+
+.scene-ms-donna .scene-character--left {
+    width: min(74vw, 64rem);
+    max-height: 96vh;
+    bottom: 5vh;
+}
+
+.scene-ms-donna .story-content {
+    transform: translateX(-10vw);
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .scene-character--left {
+        width: 94vw;
+        max-height: 62vh;
+        top: -4vh;
+        bottom: auto;
+    }
+
+    .scene-ms-donna .story-content {
+        transform: translateX(-10vw);
+    }
+}
+
+.scene-ms-donna .scene-character--left {
+    right: -11vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .scene-character--left {
+        right: -17vw;
+    }
+}
+
+.scene-ms-donna .scene-character--left {
+    right: -16vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .scene-character--left {
+        right: -22vw;
+    }
+}
+
+.scene-ms-donna .story-content {
+    transform: translateX(-6vw);
+}
+
+.scene-ms-donna .scene-character--left {
+    right: -20vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .story-content {
+        transform: translateX(-6vw);
+    }
+
+    .scene-ms-donna .scene-character--left {
+        right: -26vw;
+    }
+}
+
+.scene-ms-donna .story-content {
+    transform: translateX(-3vw);
+}
+
+.scene-ms-donna .scene-character--left {
+    right: -24vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .story-content {
+        transform: translateX(-3vw);
+    }
+
+    .scene-ms-donna .scene-character--left {
+        right: -29vw;
+    }
+}
+
+.scene-ms-donna .scene-character--left {
+    right: -8vw;
+    left: auto;
+}
+
+.scene-ms-donna .story-content {
+    left: 4vw;
+    transform: none;
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .scene-character--left {
+        right: -12vw;
+        left: auto;
+    }
+
+    .scene-ms-donna .story-content {
+        left: 3vw;
+        transform: none;
+    }
+}
+
+.scene-ms-donna .story-content {
+    left: auto;
+    transform: translateX(-3vw);
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .story-content {
+        left: auto;
+        transform: translateX(-3vw);
+    }
+}
+
+.scene-ms-donna .story-content {
+    transform: translateX(-7vw);
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .story-content {
+        transform: translateX(-7vw);
+    }
+}
+
+.scene-ms-donna .story-content {
+    transform: translateX(-11vw);
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .story-content {
+        transform: translateX(-10vw);
+    }
+}
+
+.scene-ms-donna .story-content {
+    transform: translateX(-15vw);
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .story-content {
+        transform: translateX(-14vw);
+    }
+}
+
+.scene-ms-donna .story-content {
+    transform: translateX(-18vw);
+}
+
+@media (max-width: 700px) {
+    .scene-ms-donna .story-content {
+        transform: translateX(-17vw);
+    }
+}
+
+.scene-ending-one .story-content {
+    right: clamp(1rem, 5vw, 4rem);
+    width: min(100%, 31rem);
+    padding: 1rem 1.2rem;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        right: 1rem;
+        width: min(80vw, 29rem);
+        padding: 0.9rem 1rem;
+    }
+}
+
+.scene-ending-one .story-content {
+    right: clamp(0rem, 2vw, 1.5rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        right: 0.5rem;
+    }
+}
+
+.scene-ending-one .story-content {
+    right: clamp(1rem, 4vw, 3rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        right: 1.5rem;
+    }
+}
+
+.scene-ending-one .story-content {
+    right: clamp(2rem, 8vw, 5rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-one .story-content {
+        right: 3rem;
+    }
+}
+
+.scene-animal-shelter .scene-character--left {
+    width: 60vw;
+    height: 88vh;
+    bottom: -6vh;
+}
+
+.scene-animal-shelter .story-content {
+    width: min(100%, 29rem);
+    padding: 0.9rem 1.1rem;
+    transform: translate(8vw, -4vh);
+}
+
+.scene-animal-shelter .scene-character[src*="lostcat.png"] {
+    right: 10vw;
+}
+
+@media (max-width: 700px) {
+    .scene-animal-shelter .scene-character--left {
+        width: 78vw;
+        height: 88vh;
+        bottom: -5vh;
+    }
+
+    .scene-animal-shelter .story-content {
+        width: 80%;
+        transform: translate(5vw, -3vh);
+    }
+
+    .scene-animal-shelter .scene-character[src*="lostcat.png"] {
+        right: 2vw;
+    }
+}
+
+.scene-animal-shelter .story-content {
+    width: min(100%, 27rem);
+    padding: 0.8rem 1rem;
+    transform: translate(8vw, -7vh);
+}
+
+@media (max-width: 700px) {
+    .scene-animal-shelter .story-content {
+        width: 76%;
+        padding: 0.75rem 0.9rem;
+        transform: translate(5vw, -5vh);
+    }
+}
+
+.scene-animal-shelter .story-content {
+    transform: translate(8vw, -10vh);
+}
+
+.scene-animal-shelter .scene-character[src*="lostcat.png"] {
+    right: 15vw;
+}
+
+@media (max-width: 700px) {
+    .scene-animal-shelter .story-content {
+        transform: translate(5vw, -8vh);
+    }
+
+    .scene-animal-shelter .scene-character[src*="lostcat.png"] {
+        right: 6vw;
+    }
+}
+
+.scene-animal-shelter .scene-character--left {
+    bottom: 0;
+}
+
+.scene-animal-shelter .story-content {
+    transform: translate(8vw, -12vh);
+}
+
+@media (max-width: 700px) {
+    .scene-animal-shelter .story-content {
+        transform: translate(5vw, -10vh);
+    }
+}
+
+.scene-black-cat .scene-character[src*="lostcat.png"] {
+    transform: none;
+}
+
+.scene-black-cat .story-content {
+    transform: translateX(4vw);
+}
+
+.scene-black-cat .scene-character[src*="lostcat.png"] {
+    left: -2vw;
+}
+
+@media (max-width: 700px) {
+    .scene-black-cat .story-content {
+        transform: translateX(3vw);
+    }
+
+    .scene-black-cat .scene-character[src*="lostcat.png"] {
+        left: -10vw;
+    }
+}
+
+.scene-black-cat .story-content {
+    width: min(100%, 31rem);
+    transform: translateX(6vw);
+}
+
+@media (max-width: 700px) {
+    .scene-black-cat .story-content {
+        width: 82%;
+        transform: translateX(4vw);
+    }
+}
+
+.garden-maple-return .scene-character[src*="msgardenia.png"] {
+    left: -19vw;
+}
+
+.garden-maple-return .scene-character[src*="maple.png"] {
+    right: 2vw;
+    bottom: 8vh;
+    width: min(54vw, 46rem);
+    max-height: 88vh;
+}
+
+.garden-maple-return .story-content {
+    transform: translate(12vw, -10vh);
+}
+
+@media (max-width: 700px) {
+    .garden-maple-return .scene-character[src*="msgardenia.png"] {
+        left: -27vw;
+    }
+
+    .garden-maple-return .scene-character[src*="maple.png"] {
+        right: 1vw;
+        top: -5vh;
+        bottom: auto;
+        width: 68vw;
+        max-height: 58vh;
+    }
+
+    .garden-maple-return .story-content {
+        transform: translate(9vw, -8vh);
+    }
+}
+
+.garden-maple-return .story-content {
+    transform: translate(12vw, -14vh);
+}
+
+@media (max-width: 700px) {
+    .garden-maple-return .story-content {
+        transform: translate(9vw, -11vh);
+    }
+}
+
+.garden-maple-return .story-content {
+    transform: translate(8vw, -17vh);
+}
+
+.garden-maple-return .scene-character[src*="maple.png"] {
+    right: -2vw;
+    bottom: 4vh;
+}
+
+@media (max-width: 700px) {
+    .garden-maple-return .story-content {
+        transform: translate(6vw, -14vh);
+    }
+
+    .garden-maple-return .scene-character[src*="maple.png"] {
+        right: -3vw;
+        top: -2vh;
+        bottom: auto;
+    }
+}
+
+.garden-maple-return .story-content {
+    transform: translate(5vw, -20vh);
+}
+
+.garden-maple-return .scene-character[src*="maple.png"] {
+    right: -5vw;
+}
+
+@media (max-width: 700px) {
+    .garden-maple-return .story-content {
+        transform: translate(3vw, -17vh);
+    }
+
+    .garden-maple-return .scene-character[src*="maple.png"] {
+        right: -6vw;
+    }
+}
+
+.garden-maple-return .scene-character[src*="msgardenia.png"] {
+    top: auto;
+    bottom: 5vh;
+}
+
+.garden-maple-return .scene-character[src*="maple.png"] {
+    top: auto;
+    bottom: 4vh;
+}
+
+@media (max-width: 700px) {
+    .scene-park .scene-character {
+        top: auto;
+        bottom: 4vh;
+    }
+
+    .scene-grocery-store .scene-character--left {
+        top: auto;
+        bottom: 4vh;
+    }
+
+    .scene-grocery-store .scene-character[src*="lostcat.png"] {
+        top: auto;
+        bottom: 2vh;
+    }
+
+    .scene-black-cat .scene-character[src*="lostcat.png"] {
+        top: auto;
+        bottom: 5vh;
+    }
+
+    .scene-ms-donna .scene-character--left {
+        top: auto;
+        bottom: 5vh;
+    }
+
+    .scene-bookstore .scene-character--left {
+        top: auto;
+        bottom: 6vh;
+    }
+
+    .scene-plaza .scene-character {
+        top: auto;
+        bottom: 0;
+    }
+
+    .scene-animal-shelter .scene-character--left {
+        top: auto;
+        bottom: 0;
+    }
+
+    .scene-animal-shelter .scene-character[src*="lostcat.png"] {
+        top: auto;
+        bottom: 0;
+    }
+
+    .garden-maple-return .scene-character[src*="msgardenia.png"] {
+        top: auto;
+        bottom: 5vh;
+    }
+
+    .garden-maple-return .scene-character[src*="maple.png"] {
+        top: auto;
+        bottom: 4vh;
+    }
+}
+
+@media (max-width: 700px) {
+    .scene-garden .scene-character--left {
+        top: auto;
+        bottom: 5vh;
+    }
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+    right: 2vw;
+    bottom: 0;
+    width: 50vw;
+    height: 70vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+        right: 0;
+        bottom: 0;
+        width: 64vw;
+        height: 54vh;
+    }
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+    bottom: 3vh;
+    width: 56vw;
+    height: 78vh;
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:last-of-type {
+    bottom: 3vh;
+    width: 43vw;
+    height: 45vh;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+        bottom: 3vh;
+        width: 70vw;
+        height: 60vh;
+    }
+
+    .scene-ending-two.ending-two-maple-route .ending-character:last-of-type {
+        bottom: 3vh;
+        width: 58vw;
+        height: 42vh;
+    }
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+    bottom: 6vh;
+    width: 60vw;
+    height: 84vh;
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:last-of-type {
+    bottom: 6vh;
+    width: 40vw;
+    height: 42vh;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+        bottom: 6vh;
+        width: 76vw;
+        height: 65vh;
+    }
+
+    .scene-ending-two.ending-two-maple-route .ending-character:last-of-type {
+        bottom: 6vh;
+        width: 54vw;
+        height: 39vh;
+    }
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+    right: -1vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+        right: -3vw;
+    }
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+    bottom: 8vh;
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:last-of-type {
+    left: 18vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+        bottom: 8vh;
+    }
+
+    .scene-ending-two.ending-two-maple-route .ending-character:last-of-type {
+        left: 13vw;
+    }
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+    bottom: 10vh;
+    right: -3vw;
+}
+
+@media (max-width: 700px) {
+    .scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+        bottom: 10vh;
+        right: -5vw;
+    }
+}
+
+.ending-character {
+    opacity: 1;
+}
+
+@media (max-width: 700px) {
+    .ending-character {
+        opacity: 1;
+    }
+}
+
+.scene-character {
+    min-width: 16rem;
+}
+
+.ending-character {
+    min-width: 16rem;
+}
+
+.scene-character,
+.ending-character {
+    min-width: 24rem;
+}
+
+/* Keep character artwork at a fixed size when the viewport narrows. */
+.scene-character {
+    width: 38rem !important;
+    height: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain !important;
+}
+
+.scene-character[src*="Belle.png"] {
+    width: 30rem !important;
+    height: 45rem !important;
+}
+
+.scene-character[src*="msgardenia.png"],
+.scene-character[src*="mrhawthorne.png"],
+.scene-character[src*="mshaywood.png"] {
+    width: 52rem !important;
+}
+
+.scene-character[src*="maple.png"] {
+    width: 46rem !important;
+}
+
+.scene-character[src*="mrgrain.png"] {
+    width: 52rem !important;
+}
+
+.scene-character[src*="lostcat.png"],
+.scene-character[src*="willow.png"],
+.scene-character[src*="willow2.png"] {
+    width: 36rem !important;
+}
+
+.scene-character[src*="book.png"] {
+    width: 24rem !important;
+    height: 36rem !important;
+}
+
+.ending-character {
+    min-width: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain !important;
+}
+
+.scene-ending-one .ending-character:first-of-type {
+    width: 52rem !important;
+    height: auto !important;
+}
+
+.scene-ending-one .ending-character:last-of-type {
+    width: 38rem !important;
+    height: auto !important;
+}
+
+.scene-ending-two .ending-character:first-of-type {
+    width: 56rem !important;
+    height: auto !important;
+}
+
+.scene-ending-two .ending-character:last-of-type {
+    width: 36rem !important;
+    height: auto !important;
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:first-of-type {
+    width: 42rem !important;
+    height: auto !important;
+}
+
+.scene-ending-two.ending-two-maple-route .ending-character:last-of-type {
+    width: 32rem !important;
+    height: auto !important;
+}
+
+.scene-ending-three .ending-character {
+    width: 36rem !important;
+    height: auto !important;
+}
+
+.scene-ending-three .story-content {
+    width: min(100%, 30rem);
+}
+
+@media (max-width: 700px) {
+    .scene-ending-three .story-content {
+        width: 82%;
+    }
+}
+
+.scene-ending-three .story-content {
+    width: min(100%, clamp(18rem, 40vw, 30rem));
+}
+
+@media (max-width: 900px) {
+    .scene-ending-three .story-content {
+        width: min(100%, 32vw);
+    }
+
+    .scene-ending-three .ending-character {
+        left: 4vw;
+    }
+}
+
+@media (max-width: 700px) {
+    .scene-ending-three .story-content {
+        width: min(72vw, 24rem);
+        margin-right: 0;
+    }
+
+    .scene-ending-three .ending-character {
+        top: 3vh;
+        right: auto;
+        bottom: auto;
+        left: -8vw;
+    }
+}
+
+@media (max-width: 900px) {
+    .story-scene .story-content {
+        position: absolute;
+        z-index: 2;
+        top: 4vh;
+        right: auto;
+        bottom: auto;
+        left: 50%;
+        width: min(42vw, 24rem);
+        margin: 0;
+        padding: 0.9rem 1rem;
+        transform: translateX(-50%);
+    }
+
+    .scene-garden:not(.garden-maple-return) .story-content,
+    .scene-animal-shelter:not(.animal-shelter-black-cat-route) .story-content {
+        right: 2vw;
+        left: auto;
+        transform: none;
+    }
+
+    .garden-maple-return .story-content,
+    .scene-grocery-store .story-content,
+    .animal-shelter-black-cat-route .story-content {
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .scene-park .story-content,
+    .scene-ms-donna .story-content,
+    .scene-library.library-top-floor-open .story-content,
+    .scene-bookstore .story-content {
+        right: auto;
+        left: 2vw;
+        transform: none;
+    }
+
+    .scene-black-cat .story-content,
+    .scene-ending-one .story-content {
+        right: 2vw;
+        left: auto;
+        transform: none;
+    }
+
+    .scene-ending-two .story-content {
+        right: 50%;
+        left: auto;
+        top: 4vh;
+        width: min(42vw, 24rem);
+        transform: translateX(50%);
+    }
+
+    .scene-ending-three .story-content {
+        right: 2vw;
+        bottom: 5vh;
+        top: auto;
+        left: auto;
+        width: min(38vw, 23rem);
+        margin: 0;
+        transform: none;
+    }
+
+    .scene-ending-three .ending-character {
+        top: 3vh;
+        right: auto;
+        bottom: auto;
+        left: -5vw;
+    }
+}
+
+@media (max-width: 700px) {
+    .story-scene .story-content {
+        top: 3vh;
+        width: min(76vw, 22rem);
+        padding: 0.8rem 0.9rem;
+    }
+
+    .scene-garden:not(.garden-maple-return) .story-content,
+    .scene-animal-shelter:not(.animal-shelter-black-cat-route) .story-content,
+    .scene-black-cat .story-content,
+    .scene-ending-one .story-content {
+        right: 2vw;
+        left: auto;
+        transform: none;
+    }
+
+    .garden-maple-return .story-content,
+    .scene-grocery-store .story-content,
+    .animal-shelter-black-cat-route .story-content,
+    .scene-ending-two .story-content {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: min(76vw, 22rem);
+    }
+
+    .scene-park .story-content,
+    .scene-ms-donna .story-content,
+    .scene-library.library-top-floor-open .story-content,
+    .scene-bookstore .story-content {
+        left: 2vw;
+        right: auto;
+        transform: none;
+    }
+
+    .scene-ending-three .story-content {
+        top: auto;
+        right: 2vw;
+        bottom: 4vh;
+        left: auto;
+        width: min(68vw, 21rem);
+        transform: none;
+    }
+
+    .scene-ending-three .ending-character {
+        top: 2vh;
+        left: -8vw;
+    }
+}
+
+@media (max-width: 900px) {
+    .story-scene .story-content {
+        top: 4vh;
+        width: min(42vw, 24rem);
+    }
+
+    .scene-garden:not(.garden-maple-return) .story-content,
+    .scene-animal-shelter:not(.animal-shelter-black-cat-route) .story-content,
+    .scene-black-cat .story-content,
+    .scene-ending-one .story-content {
+        right: 2vw;
+        left: auto;
+        transform: none;
+    }
+
+    .garden-maple-return .story-content,
+    .scene-grocery-store .story-content,
+    .animal-shelter-black-cat-route .story-content {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+
+    .scene-grocery-store.grocery-cat-visible .story-content {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+
+    .scene-park .story-content,
+    .scene-ms-donna .story-content,
+    .scene-library.library-top-floor-open .story-content,
+    .scene-bookstore .story-content,
+    .scene-plaza .story-content {
+        left: 2vw;
+        right: auto;
+        transform: none;
+    }
+
+    .scene-garden .scene-character--left {
+        left: -12vw;
+    }
+
+    .garden-maple-return .scene-character[src*="maple.png"] {
+        right: -10vw;
+    }
+
+    .scene-park .scene-character[src*="Belle.png"],
+    .scene-ms-donna .scene-character--left,
+    .scene-library .scene-character,
+    .scene-bookstore .scene-character--left,
+    .scene-plaza .scene-character--right {
+        right: -10vw;
+        left: auto;
+    }
+
+    .scene-grocery-store .scene-character--left,
+    .scene-animal-shelter .scene-character--left,
+    .scene-black-cat .scene-character[src*="lostcat.png"] {
+        left: -10vw;
+        right: auto;
+    }
+
+    .scene-grocery-store .scene-character[src*="lostcat.png"],
+    .scene-animal-shelter .scene-character[src*="lostcat.png"] {
+        left: auto;
+        right: -10vw;
+    }
+
+    .scene-ending-one .story-content {
+        top: 4vh;
+        right: 2vw;
+        left: auto;
+        width: min(40vw, 23rem);
+        transform: none;
+    }
+
+    .scene-ending-two .story-content {
+        top: 4vh;
+        left: 50%;
+        right: auto;
+        width: min(42vw, 24rem);
+        transform: translateX(-50%);
+    }
+
+    .scene-ending-two .ending-character:first-of-type {
+        bottom: 0;
+    }
+
+    .scene-ending-three .story-content {
+        top: auto;
+        right: 2vw;
+        bottom: 5vh;
+        left: auto;
+        width: min(38vw, 23rem);
+        transform: none;
+    }
+
+    .scene-ending-three .ending-character {
+        top: 3vh;
+        right: auto;
+        bottom: auto;
+        left: -5vw;
+    }
+}
+
+@media (max-width: 700px) {
+    .story-scene .story-content {
+        top: 3vh;
+        width: min(74vw, 21rem);
+    }
+
+    .scene-garden:not(.garden-maple-return) .story-content,
+    .scene-animal-shelter:not(.animal-shelter-black-cat-route) .story-content,
+    .scene-black-cat .story-content,
+    .scene-ending-one .story-content {
+        right: 2vw;
+        left: auto;
+        transform: none;
+    }
+
+    .garden-maple-return .story-content,
+    .scene-grocery-store .story-content,
+    .animal-shelter-black-cat-route .story-content,
+    .scene-grocery-store.grocery-cat-visible .story-content,
+    .scene-ending-two .story-content {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: min(74vw, 21rem);
+    }
+
+    .scene-park .story-content,
+    .scene-ms-donna .story-content,
+    .scene-library.library-top-floor-open .story-content,
+    .scene-bookstore .story-content,
+    .scene-plaza .story-content {
+        left: 2vw;
+        right: auto;
+        transform: none;
+    }
+
+    .scene-ending-three .story-content {
+        top: auto;
+        right: 2vw;
+        bottom: 4vh;
+        left: auto;
+        width: min(68vw, 20rem);
+        transform: none;
+    }
+
+    .scene-ending-three .ending-character {
+        top: 2vh;
+        left: -8vw;
+    }
+}
+
+@media (max-width: 900px) {
+    .scene-grocery-store .story-content {
+        top: 4vh;
+        right: 2vw;
+        left: auto;
+        width: min(40vw, 23rem);
+        transform: none;
+    }
+
+    .scene-grocery-store.grocery-cat-visible .story-content {
+        right: auto;
+        left: 2vw;
+    }
+
+    .scene-grocery-store .scene-character--left {
+        left: -10vw;
+        right: auto;
+    }
+
+    .scene-grocery-store .scene-character[src*="lostcat.png"] {
+        right: -10vw;
+        left: auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .story-content {
+        top: 3vh;
+        right: 2vw;
+        left: auto;
+        width: min(70vw, 20rem);
+        transform: none;
+    }
+
+    .scene-grocery-store.grocery-cat-visible .story-content {
+        right: auto;
+        left: 2vw;
+    }
+
+    .scene-grocery-store .scene-character--left {
+        left: -12vw;
+        right: auto;
+    }
+
+    .scene-grocery-store .scene-character[src*="lostcat.png"] {
+        right: -12vw;
+        left: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    .story-scene,
+    .scene-ending-one,
+    .scene-ending-two,
+    .scene-ending-three {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .story-scene .story-content {
+        z-index: 5 !important;
+        max-height: calc(100svh - 3rem);
+        overflow-y: auto;
+        pointer-events: auto;
+    }
+
+    .scene-character,
+    .ending-character {
+        pointer-events: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .scene-grocery-store .story-content {
+        position: fixed !important;
+        top: 1rem !important;
+        right: 1rem !important;
+        bottom: auto !important;
+        left: auto !important;
+        width: min(40vw, 23rem) !important;
+        max-height: calc(100svh - 2rem) !important;
+        overflow-y: auto !important;
+        transform: none !important;
+        z-index: 20 !important;
+        pointer-events: auto !important;
+    }
+
+    .scene-grocery-store.grocery-cat-visible .story-content {
+        right: auto !important;
+        left: 1rem !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .scene-grocery-store .story-content {
+        width: min(calc(100vw - 2rem), 20rem) !important;
+    }
+}

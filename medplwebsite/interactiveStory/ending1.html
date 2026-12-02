@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Willow at the Bakery</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+
+    <body class="story-scene scene-ending-one">
+        <img class="ending-character" src="images/characters/mrgrain.png" alt="" aria-hidden="true" hidden>
+        <img class="ending-character" src="images/characters/willow2.png" alt="" aria-hidden="true">
+
+        <main class="story-content">
+        <h1>Ending 1: Willow at the Bakery</h1>
+
+        <p> You find Willow at the bakery.</p>
+
+            </main>
+        <script>
+            const cameFromShelter = new URLSearchParams(window.location.search).get("from") === "shelter";
+            document.querySelector(".ending-character:first-of-type").hidden = !cameFromShelter;
+        </script>
+    </body>
+
+</html>

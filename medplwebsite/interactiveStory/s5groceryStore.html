@@ -3,16 +3,51 @@
     <head>
         <title>The Grocery Store</title>
         <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="choices.js" defer></script>
     </head>
 
-    <body>       
+    <body class="story-scene scene-grocery-store">
+        <img id="hawthorne-character" class="scene-character scene-character--left" src="images/characters/mrhawthorne.png" alt="" aria-hidden="true">
+        <img class="scene-character scene-character--right scene-character--small" src="images/characters/lostcat.png" alt="" aria-hidden="true" hidden>
+
+        <main class="story-content">
         <h1>Scene 5: The Grocery Store</h1>
-        <a href="/medplwebsite/interactiveStory/ending3.html">Buy cat treats.</a>
 
+        <details id="cat-treats">
+            <summary>Buy cat treats</summary>
+            <p>You leave the treats outside. A black cat comes to eat. A nearby lost-cat poster shows it is another missing cat.</p>
+            <a href="/medplwebsite/interactiveStory/ending3.html">Report the finding of a lost cat.</a>
+        </details>
 
-        <a href="/medplwebsite/interactiveStory/ending2.html">Ask if he has seen any wandering cats.</a>
-        <p>  He said Mr. Meadows buys cat food often even though he claims the family does not own a cat. He suggested that you visit the Meadows family. Finds Willow.</p>
-    
+        <br>
+        <details id="hawthorne-choice">
+            <summary>Ask Mr. Hawthorne about the cats</summary>
+            <p>He says Mr. Meadows often buys cat food, even though he claims his family does not own a cat. He suggests visiting the Meadows family.</p>
+            <a href="/medplwebsite/interactiveStory/ending2.html">Visit the Meadows family</a>
+        </details>
+
+        <script>
+            const treatsChoice = document.getElementById("cat-treats");
+            const groceryCat = document.querySelector(".scene-character--small");
+            const hawthorneChoice = document.getElementById("hawthorne-choice");
+            const hawthorne = document.getElementById("hawthorne-character");
+
+            treatsChoice.addEventListener("toggle", () => {
+                groceryCat.hidden = !treatsChoice.open;
+                hawthorne.hidden = treatsChoice.open;
+                document.body.classList.toggle("grocery-cat-visible", treatsChoice.open);
+                document.body.classList.remove("grocery-hawthorne-visible");
+            });
+
+            hawthorneChoice.addEventListener("toggle", () => {
+                hawthorne.hidden = false;
+                groceryCat.hidden = true;
+                document.body.classList.toggle("grocery-hawthorne-visible", hawthorneChoice.open);
+                document.body.classList.remove("grocery-cat-visible");
+            });
+        </script>
+
+            </main>
     </body>
 
 </html>
