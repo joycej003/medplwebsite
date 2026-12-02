@@ -107,11 +107,11 @@ a:hover {
     display: block;
     width: fit-content;
     margin: 16px auto;
-    padding: 4px 4px;
+    padding: 0.7rem 1rem;
     line-height: 1.4;
     text-decoration: none;
     color: rgb(9, 6, 0);
-    font-size: 16px;
+    font-size: 18px;
     border: 2px solid rgb(181, 138, 66, 0.6);
     background-color: rgb(246, 211, 241, 0.8);
     border-radius: 10px;
@@ -226,7 +226,8 @@ a:hover {
     box-sizing: border-box;
     width: 100%;
     margin: 0;
-    padding: 0.75rem 0.6rem;
+    padding: 1rem 0.8rem;
+    font-size: 19px;
     text-align: center;
 }
 
