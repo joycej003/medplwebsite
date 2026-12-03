@@ -14,7 +14,7 @@
         <main class="story-content">
         <h1>The Garden</h1>
 
-        <p>Willow is our neighbor’s calico cat. She often wanders around the neighborhood, but she hasn’t come home today. We promised our neighbor we’d help find her.</p>
+        <p id="story-intro">Willow is our neighbor’s calico cat. She often wanders around the neighborhood, but she hasn’t come home today. We promised our neighbor we’d help find her.</p>
 
         <div id="starting-choices">
             <a href="s2park.html">Follow the trail of paw prints</a>
@@ -34,14 +34,16 @@
 
 
         <details id="maple-route" hidden>
+
             <summary>Meet Mrs. Gardenia's granddaughter, Maple</summary>
-            <p>You walk Maple home. She runs to play with a cat on the porch. Its a calico cat.</p>
+            <p>Ms. Gardenia thanks you, and introduce you to her granddaughter, Maple. You walk Maple home. She runs to play with a cat on the porch. It's a calico cat.</p>
             <a href="ending2.html?from=maple">Finish the search with Maple</a>
         </details>
 
         <script>
             const route = new URLSearchParams(window.location.search).get("from");
             if (route === "maple") {
+                document.getElementById("story-intro").hidden = true;
                 document.getElementById("starting-choices").hidden = true;
                 document.getElementById("maple-route").hidden = false;
                 document.body.classList.add("garden-maple-return");
